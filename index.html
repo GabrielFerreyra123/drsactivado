@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DRS Activado — Archivo F1 2015–2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dark-mode">
+
+  <div class="scanline-overlay"></div>
+
+  <header>
+    <div class="header-top">
+      <div class="logo-block">
+        <span class="logo-drs">DRS</span>
+        <div class="logo-text">
+          <span class="logo-title">ACTIVADO</span>
+          <span class="logo-sub">ARCHIVO F1 · 2015 — 2025</span>
+        </div>
+      </div>
+      <div class="header-controls">
+        <div class="season-selector-wrap">
+          <label for="temporadaSelector">TEMPORADA</label>
+          <select id="temporadaSelector">
+            <option value="2025" selected>2025</option>
+            <option value="2024">2024</option>
+            <option value="2023">2023</option>
+            <option value="2022">2022</option>
+            <option value="2021">2021</option>
+            <option value="2020">2020</option>
+            <option value="2019">2019</option>
+            <option value="2018">2018</option>
+            <option value="2017">2017</option>
+            <option value="2016">2016</option>
+            <option value="2015">2015</option>
+          </select>
+        </div>
+        <button id="modo-toggle" title="Cambiar tema">
+          <span class="modo-icon">◐</span>
+        </button>
+      </div>
+    </div>
+    <nav>
+      <button class="nav-btn active" data-seccion="calendario">
+        <span class="nav-icon">📅</span>
+        <span>Calendario</span>
+      </button>
+      <button class="nav-btn" data-seccion="resultados">
+        <span class="nav-icon">🏁</span>
+        <span>Resultados</span>
+      </button>
+      <button class="nav-btn" data-seccion="posiciones">
+        <span class="nav-icon">🏆</span>
+        <span>Pilotos</span>
+      </button>
+      <button class="nav-btn" data-seccion="constructores">
+        <span class="nav-icon">🔧</span>
+        <span>Constructores</span>
+      </button>
+      <button class="nav-btn" data-seccion="clasificacion">
+        <span class="nav-icon">⏱</span>
+        <span>Clasificación</span>
+      </button>
+      <button class="nav-btn" data-seccion="pilotos">
+        <span class="nav-icon">👤</span>
+        <span>Pilotos</span>
+      </button>
+      <button class="nav-btn" data-seccion="campeones">
+        <span class="nav-icon">👑</span>
+        <span>Campeones</span>
+      </button>
+      <button class="nav-btn" data-seccion="vueltas">
+        <span class="nav-icon">⚡</span>
+        <span>V. Rápidas</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <div id="calendario" class="seccion activa"></div>
+    <div id="resultados" class="seccion"></div>
+    <div id="posiciones" class="seccion"></div>
+    <div id="constructores" class="seccion"></div>
+    <div id="clasificacion" class="seccion"></div>
+    <div id="pilotos" class="seccion"></div>
+    <div id="campeones" class="seccion"></div>
+    <div id="vueltas" class="seccion"></div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">DRS ACTIVADO</span>
+      <span>Datos vía <a href="https://jolpi.ca/ergast/" target="_blank">Jolpica API</a></span>
+      <span>Hecho con pasión por la F1 ❤️</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
